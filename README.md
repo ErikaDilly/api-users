@@ -1,6 +1,6 @@
-# 🚗 Management User API
+# 👤 Management User API
 
-API REST desenvolvida em **Node.js + Express** para simular um painel automotivo, permitindo controlar luzes de **alerta**, **farol** e **seta**, com documentação interativa via **Swagger (OpenAPI 3.0)**.
+API REST desenvolvida em **Node.js + Express** para consulta de usuarios simples,  com documentação interativa via **Swagger (OpenAPI 3.0)**.
 
 Este projeto tem foco **educacional e demonstrativo**, seguindo boas práticas de backend e documentação de APIs.
 
@@ -124,13 +124,6 @@ Os endpoints podem ser testados de três formas:
 * Boas práticas de versionamento com Git
 
 ---
-
-## 🚀 Próximas Evoluções (Roadmap)
-
-* 🔐 Autenticação JWT
-* 💾 Persistência em banco de dados
-* 🔄 WebSocket para tempo real
-* 🧪 Testes automatizados (Jest)
 * 🐳 Dockerização do projeto
 
 ---
