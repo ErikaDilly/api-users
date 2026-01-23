@@ -1,4 +1,4 @@
-# 🚗 Painel Automotivo API
+# 🚗 Management User API
 
 API REST desenvolvida em **Node.js + Express** para simular um painel automotivo, permitindo controlar luzes de **alerta**, **farol** e **seta**, com documentação interativa via **Swagger (OpenAPI 3.0)**.
 
